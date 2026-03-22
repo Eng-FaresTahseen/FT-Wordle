@@ -1,0 +1,12 @@
+{
+  "name": "ft-wordle",
+  "version": "1.0.0",
+  "description": "FT Wordle - The Word Game",
+  "private": true,
+  "scripts": {
+    "dev": "python main.py"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
